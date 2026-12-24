@@ -11,9 +11,7 @@ The tool consumes and produces [OCI-compatible container images](https://github.
 
 ![introductory movie showing some basic commands](./docs/assets/landing-movie.gif)
 
-<!-- live-links -->
 **Project page:** [gitguy268.github.io/container](https://gitguy268.github.io/container/) · [container-black.vercel.app](https://container-black.vercel.app)
-<!-- /live-links -->
 
 ## Install with Homebrew
 
@@ -25,7 +23,6 @@ container system start
 
 This builds the fork from source (about 5 minutes; Apple silicon, macOS 15 or newer). It installs the same `container` command as homebrew-core's `container`, so the two conflict.
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **You need a Mac with Apple silicon,** macOS 15 or newer (26 recommended) and Xcode 26.
@@ -57,7 +54,6 @@ This builds the fork from source (about 5 minutes; Apple silicon, macOS 15 or ne
    ```
 
    Type `exit` to leave.
-<!-- run-steps:end -->
 
 ## What this fork adds
 
